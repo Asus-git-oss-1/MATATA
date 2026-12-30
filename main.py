@@ -4,14 +4,19 @@ from telethon.tl.functions.channels import InviteToChannelRequest
 from telethon.errors import FloodWaitError, PeerFloodError, UserPrivacyRestrictedError, UserAlreadyParticipantError, UserNotMutualContactError
 import asyncio
 import random
+import os
 
 # === DATOS DE EJEMPLO (INVENTADOS) ===
 api_id = int(os.environ["TG_API_ID"])
 api_hash = os.environ["TG_API_HASH"]
 session_str = os.environ["TG_SESSION"]
+
 # ⚠️ CAMBIA ESTOS DOS DATOS POR LOS TUYOS:
-SOURCE_GROUP = "@grupo_ejemplo_origen"
-TARGET_CHANNEL = "@canal_ejemplo_destino"
+# GRUPO DE ORIGEN: de donde se obtienen los datos
+SOURCE_GROUP =   -1005654678589    #"@ o ID canal_origen"
+
+# CANAL DE DESTINO: donde se procesará la información
+TARGET_CHANNEL = -1004414628344    #"@ o ID canal_destino"
 
 MAX_PER_RUN = 25
 
