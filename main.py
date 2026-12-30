@@ -37,7 +37,7 @@ async def main():
                 await client(InviteToChannelRequest(channel=target, users=[user]))
                 invited += 1
                 print(f"[{invited}/{MAX_PER_RUN}] Agregado: {user.id}")
-                await asyncio.sleep(random.randint(45, 120))
+                await asyncio.sleep(random.randint(180, 360))
             except FloodWaitError as e:
                 print(f"FloodWait: esperando {e.seconds} segundos...")
                 await asyncio.sleep(e.seconds + 30)
