@@ -18,7 +18,7 @@ SOURCE_GROUP =   -1005654678589    #"@ o ID canal_origen"
 # CANAL DE DESTINO: donde se procesará la información
 TARGET_CHANNEL = -1004414628344    #"@ o ID canal_destino"
 
-MAX_PER_RUN = 25
+MAX_PER_RUN = 3
 
 async def main():
     async with TelegramClient(StringSession(session_str), api_id, api_hash) as client:
